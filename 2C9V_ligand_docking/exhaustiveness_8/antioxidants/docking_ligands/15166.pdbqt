@@ -1,0 +1,41 @@
+REMARK SMILES OC1CCCCCCCCC1
+REMARK SMILES IDX 10 1 11 2 2 3 1 4 3 6 4 7 9 9 8 10 7 11 6 12 5 13
+REMARK H PARENT 1 5
+REMARK Flexibility Score:   24.900
+ROOT
+ATOM      1  C   UNL     1       0.445  -1.631  -0.742  1.00  0.00     0.003 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1      -0.663  -1.445   0.296  1.00  0.00     0.032 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1      -1.926  -0.747  -0.223  1.00  0.00     0.114 C 
+BRANCH   3   4
+ATOM      4  O   UNL     1      -2.831  -0.632   0.878  1.00  0.00    -0.393 OA
+ATOM      5  H   UNL     1      -3.662  -0.257   0.538  1.00  0.00     0.210 HD
+ENDBRANCH   3   4
+BRANCH   3   6
+ATOM      6  C   UNL     1      -1.764   0.632  -0.888  1.00  0.00     0.032 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1      -1.293   1.813  -0.021  1.00  0.00     0.003 CG0
+ATOM      8  G   UNL     1       0.121   1.756   0.564  1.00  0.00     0.000 G0
+ENDBRANCH   6   7
+ENDBRANCH   3   6
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   9
+ATOM      9  C   UNL     1       1.863  -1.678  -0.163  1.00  0.00     0.000 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1       2.329  -0.508   0.717  1.00  0.00     0.000 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1       2.488   0.868   0.054  1.00  0.00     0.000 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1       1.232   1.570  -0.471  1.00  0.00     0.000 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1       0.121   1.756   0.564  1.00  0.00     0.000 CG0
+ATOM     14  G   UNL     1      -1.293   1.813  -0.021  1.00  0.00     0.000 G0
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   1   9
+TORSDOF 1

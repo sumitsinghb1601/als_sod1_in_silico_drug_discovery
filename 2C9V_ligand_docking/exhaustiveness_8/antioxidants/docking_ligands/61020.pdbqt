@@ -1,0 +1,14 @@
+REMARK SMILES CC(C)=CC=O
+REMARK SMILES IDX 2 1 1 2 3 3 4 4 5 5 6 6
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1       0.962   0.031   0.000  1.00  0.00    -0.073 C 
+ATOM      2  C   UNL     1       2.125   0.990  -0.000  1.00  0.00     0.039 C 
+ATOM      3  C   UNL     1       1.369  -1.416  -0.000  1.00  0.00     0.039 C 
+ATOM      4  C   UNL     1      -0.294   0.510   0.000  1.00  0.00     0.042 C 
+ENDROOT
+BRANCH   4   5
+ATOM      5  C   UNL     1      -1.523  -0.313   0.000  1.00  0.00     0.252 C 
+ATOM      6  O   UNL     1      -2.638   0.198  -0.000  1.00  0.00    -0.299 OA
+ENDBRANCH   4   5
+TORSDOF 1

@@ -1,0 +1,144 @@
+MODEL 1
+REMARK VINA RESULT:      -3.7      0.000      0.000
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      17.797   3.316  26.585  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      18.157   2.797  27.989  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      16.696   4.350  26.541  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      17.718   3.680  29.120  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      16.271   4.966  27.657  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      16.849   4.684  28.948  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      16.126   4.663  25.190  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:      -3.5     11.706     12.649
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      22.158  -2.537  35.652  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      21.378  -3.459  36.608  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      23.202  -3.224  34.802  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      21.424  -4.917  36.256  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      23.243  -4.562  34.690  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      22.289  -5.410  35.362  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      24.167  -2.333  34.079  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:      -3.5     11.456     12.828
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      21.557  -3.265  36.287  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      22.185  -2.170  35.405  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      21.878  -4.684  35.881  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      23.355  -2.619  34.578  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      22.855  -4.956  34.999  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      23.654  -3.913  34.406  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      21.066  -5.765  36.529  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:      -3.5      0.705      2.968
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      16.932   5.411  27.548  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      17.084   4.387  26.406  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      17.152   4.864  28.939  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      17.852   3.149  26.767  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      17.710   3.657  29.136  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      18.138   2.829  28.036  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      16.736   5.746  30.078  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:      -3.5     18.403     18.962
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      17.408 -13.571  32.401  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      15.911 -13.921  32.496  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      18.149 -14.209  31.250  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      15.305 -14.449  31.228  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      17.492 -14.801  30.238  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      16.052 -14.847  30.190  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      19.645 -14.126  31.290  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:      -3.5     26.017     27.322
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      25.091  -9.532   4.993  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      24.894 -10.871   4.257  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      23.826  -8.748   5.255  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      23.498 -11.420   4.308  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      22.613  -9.307   5.110  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      22.455 -10.684   4.711  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      24.001  -7.328   5.704  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:      -3.4      1.131      2.415
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      17.151   5.142  29.130  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      17.741   3.736  29.350  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      17.315   5.700  27.736  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      17.975   2.947  28.095  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      17.689   4.919  26.709  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      17.941   3.509  26.880  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      17.016   7.159  27.560  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:      -3.4     12.123     13.792
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      24.958  -4.206  36.773  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      23.708  -4.934  36.243  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      25.555  -3.181  35.837  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      23.003  -4.237  35.117  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      24.883  -2.746  34.757  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      23.559  -3.222  34.443  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      26.917  -2.666  36.190  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:      -3.4     11.663     12.471
+REMARK SMILES CC1=CC=CCC1
+REMARK SMILES IDX 7 1 6 2 2 3 5 4 3 5 4 6 1 7
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1      21.470  -4.222  36.184  1.00  0.00     0.035 C 
+ATOM      2  C   UNL     1      22.502  -5.170  35.545  1.00  0.00     0.032 C 
+ATOM      3  C   UNL     1      21.785  -2.749  36.066  1.00  0.00    -0.073 C 
+ATOM      4  C   UNL     1      23.402  -4.529  34.529  1.00  0.00    -0.027 C 
+ATOM      5  C   UNL     1      22.736  -2.302  35.228  1.00  0.00    -0.001 C 
+ATOM      6  C   UNL     1      23.494  -3.200  34.392  1.00  0.00    -0.004 C 
+ATOM      7  C   UNL     1      20.967  -1.820  36.912  1.00  0.00     0.039 C 
+ENDROOT
+TORSDOF 0
+ENDMDL
